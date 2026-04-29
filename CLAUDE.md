@@ -3,7 +3,7 @@
 ## Project Overview
 Both o7citizens.com and o7citizen.gg are alternate domains for the main
 dayonecitizen.com site. This is a minimal Next.js project whose only job is to
-301 redirect all traffic to o7citizen.com (which itself redirects to dayonecitizen.com).
+301 redirect all traffic to dayonecitizen.com.
 
 ## Quick Reference
 ```
@@ -24,7 +24,7 @@ This is a simple one-agent task.
     return [
       {
         source: '/:path*',
-        destination: 'https://o7citizen.com/:path*',
+        destination: 'https://dayonecitizen.com/:path*',
         permanent: true,
       },
     ]
@@ -34,7 +34,7 @@ This is a simple one-agent task.
     Primary: o7citizens.com
     Alias: o7citizen.gg
 - Test: visiting o7citizens.com/glossary should redirect to
-  o7citizen.com/glossary
+  dayonecitizen.com/glossary
 - Confirm redirect works via `curl -I https://o7citizens.com`
 - npm run build must pass
 
