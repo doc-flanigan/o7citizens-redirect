@@ -2,8 +2,16 @@
 
 ## Project Overview
 Both o7citizens.com and o7citizen.gg are alternate domains for the main
-o7citizen.com site. This is a minimal Next.js project whose only job is to
-301 redirect all traffic to o7citizen.com.
+dayonecitizen.com site. This is a minimal Next.js project whose only job is to
+301 redirect all traffic to o7citizen.com (which itself redirects to dayonecitizen.com).
+
+## Quick Reference
+```
+Referral code:  STAR-GCQJ-N6NC
+Enlist URL:     https://www.robertsspaceindustries.com/enlist?referral=STAR-GCQJ-N6NC
+Hub:            https://dayonecitizen.com
+Conventions:    E:\Claude Code\sc-portfolio\SHARED_CONVENTIONS.md
+```
 
 ## Agentic Build Instructions
 This is a simple one-agent task.
@@ -30,4 +38,6 @@ This is a simple one-agent task.
 - Confirm redirect works via `curl -I https://o7citizens.com`
 - npm run build must pass
 
-## Commit Convention: feat/fix: [description]
+## Network Conventions
+See `E:\Claude Code\sc-portfolio\SHARED_CONVENTIONS.md` for commit convention
+and tech stack.
